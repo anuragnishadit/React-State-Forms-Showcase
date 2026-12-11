@@ -406,6 +406,85 @@
   font-weight: 600;
 }
 
+/* Todo */
+.todo-form {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.todo-add-btn {
+  flex-shrink: 0;
+}
+
+.todo-empty {
+  padding: 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  border: 1px dashed var(--border-strong);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.55rem 0.75rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.todo-label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.todo-label input {
+  accent-color: var(--primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.todo-text {
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.btn-danger-sm {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.78rem;
+  background: var(--danger-soft);
+  color: var(--danger);
+  border-color: rgba(225, 29, 72, 0.25);
+  flex-shrink: 0;
+}
+
+.btn-danger-sm:hover {
+  background: rgba(225, 29, 72, 0.18);
+}
+
 @media (max-width: 640px) {
   .app-shell {
     padding: 1.5rem 1rem 3rem;

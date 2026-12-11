@@ -11,6 +11,7 @@ import MultiInputForm from './MultiInputForm';
 import AdvancedForm from './AdvancedForm';
 import UnControlledForm from './UnControlledForm';
 import BasicValidationForm from './BasicValidationForm';
+import Todo from './Todo';
 
 function App() {
   return (
@@ -24,7 +25,7 @@ function App() {
           </p>
         </div>
         <div className="app-stats">
-          <span className="stat-pill">11 Components</span>
+          <span className="stat-pill">12 Components</span>
           <span className="stat-pill">React 19</span>
         </div>
       </header>
@@ -47,7 +48,7 @@ function App() {
       <section className="section-block">
         <div className="section-heading">
           <h2 className="section-title">Forms &amp; Validation</h2>
-          <span className="section-caption">5 components</span>
+          <span className="section-caption">6 components</span>
         </div>
         <div className="components-grid">
           <SimpleForm />
@@ -55,6 +56,7 @@ function App() {
           <AdvancedForm />
           <UnControlledForm />
           <BasicValidationForm />
+          <Todo />
         </div>
       </section>
     </div>
